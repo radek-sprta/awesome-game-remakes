@@ -363,6 +363,7 @@ If you are looking for not only remakes have a look at:
 - [Gunboat](https://github.com/PlasticCog/Gunboat) - Open-source recomp of the game Gunboat.
 - [pizzalegacy](https://codeberg.org/cowomaly/pizzalegacy) - Pizza Legacy is an open-source reimplementation of the 1994 DOS game Pizza Tycoon (released as Pizza Connection in Germany).
 - [OpenGG](https://github.com/tymsky/OpenGG) - Open-source engine for Gearhead Garage: The Virtual Mechanic (1999), the car repair game; requires the original game files.
+- [OpenSGolf](https://github.com/crspytopgn/opensgolf) - Reimplementation of Sid Meier's SimGolf for Windows, macOS, Linux, Android and the browser. Uses the original game files or its own free art :flower_playing_cards:.
 - [OpenPrivateer](https://openprivateer.org/) - Open-source remake of Wing Commander: Privateer (1993). Requires original game files.
 - [OpenReliant](https://github.com/OpenReliant/openreliant) - Rebuild of Starlancer in Zig and SDL3.
 - [OpenTIE](https://github.com/elyosh/Opentie) - Open-source recomp of TIE Fighter.
