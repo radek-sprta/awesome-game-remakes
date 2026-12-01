@@ -249,6 +249,7 @@ If you are looking for not only remakes have a look at:
 - [Dragon Ball Z: Super Saiya Densetsu](https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust) - Rust rewrite and static recomp of the SNES card RPG, with an optional HD remaster mode.
 - [Earthbound Companion](https://github.com/rages4calm/earthbound-companion) - Recomp of Earthbound (SNES) to PC.
 - [Exult](https://github.com/exult/exult) - Project to recreate Ultima 7 for modern operating systems.
+- [Fable: Return to Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) - A modern, native PC and Android remake of Fable II and Fable III.
 - [Falltergeist](https://github.com/falltergeist/falltergeist) - Crossplatform Fallout 2 game engine writen in C++ and SDL.
 - [Freeablo](https://github.com/wheybags/freeablo) - Open-source implementation of the Diablo engine.
 - [FreeFT](https://github.com/nadult/FreeFT) - Real-time, isometric action game engine inspired by Fallout Tactics.
