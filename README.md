@@ -41,6 +41,7 @@ If you are looking for not only remakes have a look at:
 - [King Kong Recompiled](https://github.com/TekRantGaming/king-kong-recompiled) - King Kong (Xbox 360) recomp to Windows and Linux.
 - [Lantern Engine](https://github.com/Awakenchan/LanternEngine) - Bloodborne recomp to Windows and Linux.
 - [LCS Recomp](https://github.com/elmasas/lcs-recomp) - GTA: Liberty City Stories (PSP) recomp to Windows.
+- [Magic Balls](https://github.com/turican0/MagicBalls) - Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2
 - [MDK Sdl](https://github.com/nemo22/mdk-sdl) - Port of MDK to SDL. Includes enhancements.
 - [MeleePC](https://github.com/999sian/melee-pc) - Super Smash Bros. Melee recomp to desktop and mobile.
 - [Metal Mutant-web](https://github.com/kznsq/metal-mutant-web) - Metal Mutant recomp to JavaScript.
@@ -170,6 +171,7 @@ If you are looking for not only remakes have a look at:
 - [mint-metal](https://github.com/zturtleman/mint-metal) - Incomplete (unusable for practical purposes) Heavy Metal F.A.K.K.² / American McGee's Alice game code for Spearmint.
 - [NBlood](https://github.com/nukeykt/NBlood) - Port of the classic FPS Blood.
 - [NearChuckle](https://github.com/rohit-n/NearChuckle) - A Linux port of Far Cry 1.
+- [vril-engoine](https://github.com/nzp-team/vril-engine) - The Nazi Zombies: Portable engine. Powered by Vril'Ya technology.
 - [Oblivion-Reconstructed](https://github.com/themuffinator/Oblivion-Reconstructed) - Reverse-engineered Oblivion Extension Pack source code for original Quake II.
 - [OmegA-engine](https://github.com/Bishop-333/OmegA-engine) - Modern OpenArena engine based on Quake3e
 - [OmegA-mod](https://github.com/Bishop-333/OmegA-mod) - OmegA mod for OpenArena
@@ -183,6 +185,9 @@ If you are looking for not only remakes have a look at:
 - [Perfect Dark](https://github.com/DabDavis/perfect-dark-dabs-mod) - Recomp of the N64 game Perfect Dark to PC, with enhancements.
 - [qk1](https://git.sr.ht/~ft/qk1) - Modernized Quake for Unix-like operating systems and 9front.
 - [qk1](https://github.com/qwx9/qk1) - quake 1 and quakeworld port for plan9.
+- [q2pro](https://github.com/MashedD/q2pro) - An enhanced Quake 2 client and server for Windows and Linux, built for smooth play, low input lag and modern systems while staying compatible with existing servers, mods and demos.
+- [q2pro-ng](https://github.com/skullernet/q2pro-ng) - Experimental client and server for Quake II Enhanced. The goal is to improve the engine further than KEX port did: put game code into QVM sandbox, add proper client game module, and clean up network protocol by dropping legacy features.
+- [q2repro](https://github.com/Paril/q2repro) - Q2REPRO is a fork of Q2PRO designed to be a drop-in replacement of the Kex Quake II re-release engine.
 - [q2tools-220](https://github.com/qbism/q2tools-220) - Quake 2 map compiler tools with v220 map support, automatic phong, enhancements, and fixes. 
 - [Q2RTXPerimental](https://github.com/PolyhedronStudio/Q2RTXPerimental) - My 'Experimental' fork of NVIDIA’s implementation of RTX ray-tracing in Quake II
 - [qfusion](https://github.com/Warsow/qfusion) - This is Warsow's fork of qfusion, the id Tech 2 derived game engine.
@@ -206,6 +211,7 @@ If you are looking for not only remakes have a look at:
 - [tremulous](https://github.com/justinl1996/tremulous) - Latest Tremulous based on GrangerHub/tremulous
 - [Tyrquake](https://github.com/libretro/tyrquake) - Libretro port of Tyrquake.
 - [UZDoom](https://github.com/UZDoom/UZDoom) - Modder-friendly OpenGL and Vulkan source port based on the DOOM engine. :flower_playing_cards:
+- [unezquake](https://github.com/dusy-qw/unezquake-source) - unezQuake is a fork of the ezQuake client that aims to bring more permissive standards and fun features to Quakeworld to help the game evolve in a positive way.
 - [MadnessPatch](https://github.com/Wemino/MadnessPatch) - A patch that fixes various issues in the PC port of Alice: Madness Returns.
 - [VorpalFix](https://github.com/Wemino/VorpalFix) - A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice.
 - [vkQuake](https://github.com/Novum/vkQuake) - Vulkan Quake port based on QuakeSpasm.
