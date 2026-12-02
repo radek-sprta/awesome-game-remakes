@@ -72,6 +72,7 @@ If you are looking for not only remakes have a look at:
 - [DetectiveDS](https://github.com/RustyPixelsUK/DetectiveDS) - A remake of the original C64 classic The Detective Game for Nintendo DS.
 - [Dusklight](https://github.com/TwilitRealm/dusklight) - Dusklight is a reverse-engineered reimplementation of Twilight Princess.
 - [Flipendo](https://github.com/kroplabeskidu/flipendo) - Source port of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) on SurrealEngine. Requires the original game files.
+- [Horké léto Remastered](https://github.com/007hacky007/horke-leto-remastered) - Engine reimplementation of the Czech adventure Horké léto (1998) for macOS and Windows, with redrawn scenes. Requires the original CD.
 - [HPEngine](https://github.com/artemnikonov/hpengine) - Engine reimplementation of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) that runs the games' own UnrealScript; native on Macs, Windows, Linux and Steam Deck. Requires the original game files.
 - [lba1-classic](https://github.com/LBALab/lba1-classic) - Little Big Adventure: Twinsen's Adventure Definitive Edition
 - [lba2-classic-community](https://github.com/LBALab/lba2-classic-community) - Little Big Adventure 2 engine source code.
@@ -96,6 +97,7 @@ If you are looking for not only remakes have a look at:
 - [galaxy-eggbert](https://github.com/openeggbert/galaxy-eggbert) - 3D remake of Speedy Blupi / Mobile Eggbert, moving from Urho3D toward a native CNA + Easy3D engine.
 - [guardian](https://github.com/LaughingInPurgatory/guardian) - A modern, endless remake of the classic arcade game Defender
 - [GradiusRemake](https://github.com/luisfae/GradiusRemake) - Remake of the game Gradius (NES - 1986)
+- [Kdo chce bít milionáře](https://github.com/007hacky007/kdo-chce-bit-milionare) - Engine reimplementation in Rust of Who Wants to Beat Up a Millionaire (2000, Czech release) for macOS and Windows. Requires the original CD.
 - [Maze-Runner-FPS](https://github.com/IbsYoussef/Maze-Runner-FPS) - Remake of classic Maze Runner game from the 70s -- written in Rust
 - [Metal-Slug-Remake](https://github.com/ahmadraza2730/Metal-Slug-Remake) - A Metal Slug-inspired 2D action game built in C++ with SFML — featuring enemy AI, procedural terrain via Perlin noise, and a full weapon/damage system. OOP course project (CS-1004). 
 - [Mr.Boom](https://github.com/Javanaise/mrboom-libretro) - 8-player Bomberman clone for RetroArch/Libretro.
@@ -110,6 +112,7 @@ If you are looking for not only remakes have a look at:
 - [Retro-Arcade-Remakes](https://github.com/danywaked/Retro-Arcade-Remakes) - C++ retro arcade remakes showcasing clean OOP design, game loops, collision systems, and state management.
 - [SpaceRox.MX2](https://github.com/lostjared/SpaceRox.MX2) - 2D Asteroids Style Game using MX2.
 - [Taisei](https://github.com/taisei-project/taisei) - Fan-made, open-source clone of the Touhou series. :flower_playing_cards:
+- [That's You!](https://github.com/007hacky007/thats-you-desktop) - The PS4 PlayLink party game rebuilt as a native Mac and PC game from your own copy; phones join through a web page instead of the discontinued app.
 - [The Great Escape in C](https://github.com/dpt/The-Great-Escape-in-C) - Classic ZX Spectrum game The Great Escape in portable C. :flower_playing_cards:
 - [Zelda Classic](https://github.com/ArmageddonGames/ZeldaClassic) - A game and editing tool that lets you create custom Legend of Zelda quests.
 - [WarhawkDS](https://github.com/RustyPixelsUK/WarhawkDS) - Warhawk DS remake of the C64 game Warhawk to the Nintendo DS in native assembler.
@@ -310,6 +313,9 @@ If you are looking for not only remakes have a look at:
 - [hi-octane202x](https://github.com/woalexan/hi-octane202x) - Hi-Octane with level editor using Irrlicht engine.
 - [HiOctaneTools](https://github.com/movAX13h/HiOctaneTools) - Tools to inspect and modify levels of the game Hi-Octane by Bullfrog (1995).
 - [Interstate 82 Widescreen Fix](https://github.com/SputnikKaputtnik/interstate82-widescreen-4k-fix) - Critical fixes to the game Interstate 82.
+- [NFS High Stakes for Apple Silicon](https://github.com/007hacky007/need-for-speed-4-macos-arm64) - Recomp of Need for Speed: High Stakes (PC) to native macOS on Apple Silicon. Builds from your own game copy.
+- [NFS Most Wanted for Apple Silicon](https://github.com/007hacky007/nfs-most-wanted-macos-arm64) - Recomp of Need for Speed: Most Wanted (2005, PC) to native macOS on Apple Silicon. Builds from your own game copy.
+- [NFS Porsche Unleashed for Apple Silicon](https://github.com/007hacky007/nfs-porsche-macos-arm64) - Recomp of Need for Speed: Porsche Unleashed (PC) to native macOS on Apple Silicon. Builds from your own game copy.
 - [Open76](https://github.com/rob518183/Open76) - Interstate '76 engine reimplementation
 - [OpenMCM2](https://github.com/crspytopgn/openmcm2) - Motocross Madness 2 (2000) engine reimplementation in Rust for Windows, macOS, Linux and the browser; uses your own MM2 files or its free art set. :flower_playing_cards:
 - [OpenNFS](https://github.com/OpenNFS/OpenNFS) - Attempt to recreate the classic Need for Speed Games (1-6).
@@ -327,6 +333,7 @@ If you are looking for not only remakes have a look at:
 - [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996) for Windows and macOS; requires the original CD's files.
 - [Street Rod](https://github.com/kylofon/street-rod-sdl3) - Recomp of Street Rod.
 - [Street Rod Enhanced](https://github.com/kylofon/streetrod-enhanced) - Enhanced version of Street Rod.
+  - [Street Rod Remastered](https://github.com/007hacky007/street-rod-remastered) - Fork of Street Rod Enhanced that adds Street Rod 2, every picture redrawn at 4x and the music played by a band.
 - [Test Drive](https://github.com/kylofon/test-drive-sdl3) - Open-source recomp of Test Drive (1987).
 - [Test Drive Enhanced](https://github.com/kylofon/testdrive-enhanced) - Enhanced version of Test Drive.
 - [Test Drive II](https://github.com/kylofon/test-drive-2-sdl3) - Open-source recomp of Test Drive II: The Duel.
@@ -360,6 +367,7 @@ If you are looking for not only remakes have a look at:
 - [FS2Open](https://github.com/scp-fs2open/fs2open.github.com) - FreeSpace2 Source Code Project.
 - [Librelancer](https://github.com/Librelancer/Librelancer) - Reimplementation of the 2003 space game Freelancer.
 - [Endless Sky](https://github.com/endless-sky/endless-sky) - Space exploration, trading, and combat game.
+- [Gearhead Garage for Apple Silicon](https://github.com/007hacky007/gearhead-garage-macos-arm64) - Recomp of Snap-on Gearhead Garage (1999, PC) to native macOS on Apple Silicon. Builds from your own game copy.
 - [Gunboat](https://github.com/PlasticCog/Gunboat) - Open-source recomp of the game Gunboat.
 - [pizzalegacy](https://codeberg.org/cowomaly/pizzalegacy) - Pizza Legacy is an open-source reimplementation of the 1994 DOS game Pizza Tycoon (released as Pizza Connection in Germany).
 - [OpenGG](https://github.com/tymsky/OpenGG) - Open-source engine for Gearhead Garage: The Virtual Mechanic (1999), the car repair game; requires the original game files.
@@ -382,6 +390,7 @@ If you are looking for not only remakes have a look at:
 - [Ancient Beast](https://github.com/FreezingMoon/AncientBeast) - Spiritual successor to Heroes of Might and Magic III focusing on combat; matched based eSport.
 - [Antares](https://github.com/arescentral/antares) - Remake of Ares, a tactical space combat game.
 - [Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) - Open source RTS game built on top of the Recoil RTS Engine
+- [Black & White 2 for Apple Silicon](https://github.com/007hacky007/black-and-white-2) - Recomp of Black & White 2 (2005, PC) to native macOS on Apple Silicon. Builds from your own game discs.
 - [CivOne](https://github.com/SWY1985/CivOne) - Implementation of Sid Meier's Civilization.
 - [Unciv](https://github.com/yairm210/Unciv) - Open-source Android/Desktop remake of Civ V.
 - [OpenCiv3](https://github.com/C7-Game/OpenCiv3) - OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C#.
@@ -422,6 +431,7 @@ If you are looking for not only remakes have a look at:
 - [kiomet](https://github.com/SoftbearStudios/kiomet) - Kiomet.com real-time strategy game (repository commits may lag behind game updates)
 - [machines](https://github.com/WiredForWar/machines) - Community fork of Machines: Wired for War
 - [Mad TV online](https://madtvgame-tribute.com) - Recomp and enhancement/fixes to the German DOS game Mad TV. No github available yet, but playable online. Mad TV is a unique game that was quite buggy, and this recomp includes many fixes.
+- [Mad TV Upscaled](https://github.com/007hacky007/mad-tv-upscaled) - Recomp of Mad TV (DOS, 1991) to macOS and Windows, with every picture upscaled 6x. Requires the original game files.
 - [maxr](https://github.com/maxr-dot-org/maxr) - A turn based strategy game.
 - [mc2](https://github.com/alariq/mc2) - Mech Commander 2 open source engine + OpenGL Linux port.
 - [MegaGlest](https://github.com/MegaGlest/megaglest-source) - MegaGlest real-time strategy game engine (cross-platform, 3-d).
