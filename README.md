@@ -289,6 +289,7 @@ If you are looking for not only remakes have a look at:
 - [Ghostship](https://github.com/HarbourMasters/Ghostship) - Super Mario 64 reimplementation for PC.
 - [Jak Project](https://github.com/open-goal/jak-project) - The project's goal is to port the original trilogy (Jak 1 -> Jak 3) to PC.
 - [Jazz² Resurrection](https://github.com/deathkiller/jazz2) - Reimplementation of Jazz Jackrabbit 2.
+- [King's Valley II](https://github.com/wagenheimer/kings-valley-2) - C# reconstruction of the 1988 Konami MSX puzzle platformer, with local cartridge extraction, MSX1 and MSX2 presentations, the Edit Contest challenges and a level editor.
 - [Lionheart Remake](https://github.com/b3dgs/lionheart-remake) - Java remake of Lionheart Amiga game.
 - [ManicMinerLL](https://github.com/RustyPixelsUK/ManicMinerLL) - A re-working of Manic Miner onto the DS using levels created for other official computer released versions.
 - [NXEngine-evo](https://github.com/nxengine/nxengine-evo) - Rewrite of the masterpiece jump-and-run platformer Doukutsu Monogatari (also known as Cave Story).
