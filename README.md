@@ -74,7 +74,7 @@ If you are looking for not only remakes have a look at:
 - [Dusklight](https://github.com/TwilitRealm/dusklight) - Dusklight is a reverse-engineered reimplementation of Twilight Princess.
 - [Flipendo](https://github.com/kroplabeskidu/flipendo) - Source port of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) on SurrealEngine. Requires the original game files.
 - [Horké léto Remastered](https://github.com/007hacky007/horke-leto-remastered) - Engine reimplementation of the Czech adventure Horké léto (1998) for macOS and Windows, with redrawn scenes. Requires the original CD.
-- [HPEngine](https://github.com/artemnikonov/hpengine) - Engine reimplementation of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) that runs the games' own UnrealScript; native on Macs, Windows, Linux and Steam Deck. Requires the original game files.
+- [HPEngine](https://github.com/artemnikonov/hpengine) - Engine reimplementation of Harry Potter and the Philosopher's Stone, Chamber of Secrets and Prisoner of Azkaban (PC, KnowWonder) that runs the games' own UnrealScript; native on Macs, Windows, Linux and Steam Deck. Requires the original game files.
 - [lba1-classic](https://github.com/LBALab/lba1-classic) - Little Big Adventure: Twinsen's Adventure Definitive Edition
 - [lba2-classic-community](https://github.com/LBALab/lba2-classic-community) - Little Big Adventure 2 engine source code.
 - [lba2remake](https://github.com/LBALab/lba2remake) - A Little Big Adventure 2 / Twinsen's Odyssey reimplementation in JavaScript / Three.js / React.
