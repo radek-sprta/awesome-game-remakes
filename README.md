@@ -340,7 +340,7 @@ If you are looking for not only remakes have a look at:
 - [Scale Miniatures](https://github.com/hivvu/scale-miniatures) - Open source recomp of Micro Machines in TypeScript.
 - [Sega Rally 2006 Recomp](https://github.com/PipeKnight/sega-rally-2006) - Arcade rally racing with controller remapping. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) - Recomp of Need For Speed: Most Wanted (2005, Xbox 360) to PC.
-- [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996) for Windows and macOS; requires the original CD's files.
+- [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996) for Windows, macOS and Linux; requires the original CD's files.
 - [Street Rod](https://github.com/kylofon/street-rod-sdl3) - Recomp of Street Rod.
 - [Street Rod Enhanced](https://github.com/kylofon/streetrod-enhanced) - Enhanced version of Street Rod.
   - [Street Rod Remastered](https://github.com/007hacky007/street-rod-remastered) - Fork of Street Rod Enhanced that adds Street Rod 2, every picture redrawn at 4x and the music played by a band.
