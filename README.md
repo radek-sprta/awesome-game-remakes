@@ -330,6 +330,7 @@ If you are looking for not only remakes have a look at:
 - [PlayStunts](https://github.com/ACatWithEbola/playstunts) - Recomp of Stunts to TypeScript, playable online.
 - [OutRun](https://github.com/ZgzInfinity/OutRun) - A new version of the game Out Run of 1986 for PC using SFML and C++
 - [Quarantine](https://github.com/mattseabrook/Quarantine) - Game Engine re-creation of Quarantine by Imagexcel
+- [R: Racing Evolution Recomp](https://github.com/PipeKnight/r-racing-evolution) - Circuit racing with a wider camera. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [re-stunts](https://github.com/CommonLoon102/restunts-bb11) - Recomp of the game Stunts. Original and enhanced versions.
 - [Reburn 3](https://github.com/reburndev/reburn3) - A work-in-progress open source reimplementation of Burnout 3: Takedown.
 - [retruxx](https://github.com/mindflower/retruxx) - Reverse engineered Hard Truck Apocalypse.
@@ -337,6 +338,7 @@ If you are looking for not only remakes have a look at:
 - [Rollcage Redux](https://www.codemonkey.me.uk/rollcage_redux.php) - Port of the classic game Rollcage.
 - [RVGL](https://rvgl.org/) - Cross-platform engine for Re-Volt.
 - [Scale Miniatures](https://github.com/hivvu/scale-miniatures) - Open source recomp of Micro Machines in TypeScript.
+- [Sega Rally 2006 Recomp](https://github.com/PipeKnight/sega-rally-2006) - Arcade rally racing with controller remapping. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) - Recomp of Need For Speed: Most Wanted (2005, Xbox 360) to PC.
 - [Spirited Drive](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996) for Windows and macOS; requires the original CD's files.
 - [Street Rod](https://github.com/kylofon/street-rod-sdl3) - Recomp of Street Rod.
@@ -348,12 +350,17 @@ If you are looking for not only remakes have a look at:
 - [Test Drive II Enhanced](https://github.com/kylofon/testdrive2-enhanced) - Enhanced version of Test Drive II: The Duel.
 - [Test Drive III](https://github.com/kylofon/test-drive-3-sdl3) - Recomp of Test Drive III: The Passion.
 - [Test Drive III Enhanced](https://github.com/kylofon/testdrive3-enhanced) - Enhanced version of Test Drive III: The Passion.
+- [Tokyo Xtreme Racer 3 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-3) - Highway racing with scripted battle and save tests. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
+- [Tokyo Xtreme Racer Drift 2 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) - Mountain racing with adjustable rendering resolution. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
+- [Tokyo Xtreme Racer Drift Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) - Mountain drift racing with analog trigger controls. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
+- [Tokyo Xtreme Racer Zero Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-zero) - Night highway racing with a low-spec display preset. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [tube64](https://github.com/rep-stosw/tube64) - 64-bit version of DOS game Tube (Bullfrog, 1994)
 - [SpagettiKart](https://github.com/HarbourMasters/SpaghettiKart) - Reimplementation of Mario Kart 64 for PC.
 - [Vangers](https://github.com/KranX/Vangers) - Racing/RPG hybrid made open-source by its creators, written in C++.
 - [Vange-rs](https://github.com/kvark/vange-rs) - The idea of this project is to replicate the old look and behavior of Vangers, but with native hardware acceleration for the graphics.
 - [Vette](https://github.com/PlasticCog/Vette2026) - Recomp of the game Vette by Spectrum Holobyte.
 - [wipEout Rewrite](https://github.com/phoboslab/wipeout-rewrite) - Reimplementation of the 1995 PSX game wipEout. :flower_playing_cards:
+- [WRC: Rally Evolved Recomp](https://github.com/PipeKnight/wrc-rally-evolved) - Stage rally driving with wheel and pedal calibration. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 
 ## Simulator
 - [Aces of the Pacific](https://github.com/kylofon/aces-of-the-pacific-sdl3) - Recomp of Dynamix' Aces of the Pacific.
