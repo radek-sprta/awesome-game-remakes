@@ -350,6 +350,8 @@ If you are looking for not only remakes have a look at:
 - [Test Drive II Enhanced](https://github.com/kylofon/testdrive2-enhanced) - Enhanced version of Test Drive II: The Duel.
 - [Test Drive III](https://github.com/kylofon/test-drive-3-sdl3) - Recomp of Test Drive III: The Passion.
 - [Test Drive III Enhanced](https://github.com/kylofon/testdrive3-enhanced) - Enhanced version of Test Drive III: The Passion.
+- [TOCA Race Driver 2 Recomp](https://github.com/PipeKnight/toca-race-driver-2) - Touring car racing with analog trigger controls. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
+- [TOCA Race Driver 3 Recomp](https://github.com/PipeKnight/toca-race-driver-3) - Multi-discipline racing with wheel and pedal support. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [Tokyo Xtreme Racer 3 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-3) - Highway racing with scripted battle and save tests. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [Tokyo Xtreme Racer Drift 2 Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2) - Mountain racing with adjustable rendering resolution. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
 - [Tokyo Xtreme Racer Drift Recomp](https://github.com/PipeKnight/tokyo-xtreme-racer-drift) - Mountain drift racing with analog trigger controls. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.
