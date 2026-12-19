@@ -182,6 +182,7 @@ If you are looking for not only remakes have a look at:
 - [OpenMoHAA](https://github.com/openmoh/openmohaa) - Open re-implementation of Medal of Honor: Allied Assault including Spearhead and Breakthrough expansions.
 - [openQ4](https://github.com/themuffinator/openQ4) - The modern binary replacement for QUAKE 4.
 - [openQ4-game](https://github.com/themuffinator/openQ4-game) - openQ4 game libraries
+- [OpenSoldat](https://github.com/opensoldat/opensoldat) - Open-source version of Soldat, a fast-paced 2D multiplayer shooter.
 - [OpenSpades](https://github.com/yvt/openspades) - Compatible client of Ace of Spades, a voxel FPS.
 - [Perfect Dark](https://github.com/DabDavis/perfect-dark-dabs-mod) - Recomp of the N64 game Perfect Dark to PC, with enhancements.
 - [qk1](https://git.sr.ht/~ft/qk1) - Modernized Quake for Unix-like operating systems and 9front.
