@@ -81,6 +81,7 @@ If you are looking for not only remakes have a look at:
 - [ScummVM](https://github.com/scummvm/scummvm) - Allows you to run certain classic graphical point-and-click adventure games such Maniac Mansion and Monkey Island.
   - [ScummVM AI Upscale](https://github.com/fleccy/scummvm-ai-upscale/) - Fork of ScummVM that uses AI to upscale in real-time.
 - [Titanic: Adventure Out of Time](https://github.com/itskenny0/titanic-godot) - Recomp of Titanic Adventure Out of Time to Godot.
+- [true-love-port](https://github.com/sr00t3d/true-love-port) - Unofficial C++17 engine reimplementation of the adult visual novel True Love (1995) for Linux, Windows, PS3 and PS4, with a Brazilian Portuguese translation. Requires the original game files; no game data included.
 - [twin-e](https://github.com/LBALab/twin-e) - TwinEngine: a Little Big Adventure engine.
 - [timeco](https://github.com/LBALab/timeco) - Time Commando Reimplementation
 - [v64tng](https://github.com/mattseabrook/v64tng) - Game Engine re-creation of The 7th Guest
