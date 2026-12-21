@@ -543,3 +543,5 @@ If you are looking for not only remakes have a look at:
 - [Zero-K](https://github.com/ZeroK-RTS/Zero-K) - Open source RTS game running on the Spring/Recoil engine
 
 ## Visual Novel
+
+- [true-love-port](https://github.com/sr00t3d/true-love-port) - Unofficial C++17 engine reimplementation of the adult visual novel True Love (1995) for Linux, Windows, PS3 and PS4, with a Brazilian Portuguese translation. Requires the original game files; no game data included.
