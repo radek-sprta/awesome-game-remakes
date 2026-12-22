@@ -99,6 +99,7 @@ If you are looking for not only remakes have a look at:
 - [guardian](https://github.com/LaughingInPurgatory/guardian) - A modern, endless remake of the classic arcade game Defender
 - [GradiusRemake](https://github.com/luisfae/GradiusRemake) - Remake of the game Gradius (NES - 1986)
 - [Kdo chce bít milionáře](https://github.com/007hacky007/kdo-chce-bit-milionare) - Engine reimplementation in Rust of Who Wants to Beat Up a Millionaire (2000, Czech release) for macOS and Windows. Requires the original CD.
+- [KSPS-Rust](https://github.com/jakequicksilver9/KSPS-Rust) - Reimplementation of Kelly Slater's Pro Surfer (2003, PC) in Rust and Bevy. Free surf only, no career mode. Building it requires the original game files. Playable at https://ksps.io.
 - [Maze-Runner-FPS](https://github.com/IbsYoussef/Maze-Runner-FPS) - Remake of classic Maze Runner game from the 70s -- written in Rust
 - [Metal-Slug-Remake](https://github.com/ahmadraza2730/Metal-Slug-Remake) - A Metal Slug-inspired 2D action game built in C++ with SFML — featuring enemy AI, procedural terrain via Perlin noise, and a full weapon/damage system. OOP course project (CS-1004). 
 - [Mr.Boom](https://github.com/Javanaise/mrboom-libretro) - 8-player Bomberman clone for RetroArch/Libretro.
