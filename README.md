@@ -26,6 +26,7 @@ If you are looking for not only remakes have a look at:
 - [Racing](#racing)
 - [Simulator](#simulator)
 - [Strategy](#strategy)
+- [Visual Novel](#visual-novel)
 
 ## Action
 - [Airborn Ranger](https://github.com/xor2003/airborn-ranger) - Airborn Ranger recomp to Windows, Linux, and Android.
@@ -535,3 +536,5 @@ If you are looking for not only remakes have a look at:
 - [Zed Online](https://sourceforge.net/projects/zedonline/) - Remake of the 1996 classic game Z.
 - [Zero Hour Reforged](https://github.com/olcayseygan/CnCGeneralsZH-Reforged) - Command & Conquer: Generals - Zero Hour source port: 64-bit, Direct3D 11, VS2022/CMake, original bugs fixed and a skirmish AI that builds a base. Uses the data files from a retail copy.
 - [Zero-K](https://github.com/ZeroK-RTS/Zero-K) - Open source RTS game running on the Spring/Recoil engine
+
+## Visual Novel
