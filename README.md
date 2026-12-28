@@ -402,6 +402,7 @@ If you are looking for not only remakes have a look at:
 - [Wing Commander 1 Reloaded](https://wingcomreloaded.itch.io/wingcommander1reloaded) - Modern recreation of Wing Commander I.
 
 ## Strategy
+- [aak2](https://github.com/rowanseymour/aak2) - Work-in-progress reimplementation of Axis & Allies (2004) and Kohan II: Kings of War in Rust and Bevy, for Windows, Linux and macOS. Requires the original game files.
 - [aeon](https://github.com/lordbasilaiassistant-sudo/aeon) - Open-source browser god-game & civilization sim where every creature is a real, evolving neural network. Fusion of WorldBox (god sandbox) and Civ (deep progression) - lead a people in Survival or shape the world in Creative. Artificial life, genetic evolution, emergent societies.
 - [1oom](https://github.com/1oom-fork/1oom) - 1oom is a Master of Orion Classic (1993) game engine recreation that requires the original files to run.
 - [Allure](https://github.com/LixieWulf/Allure) - A massive HJSON mod focusing around quick-action, immersive RTS gameplay. Lore package included.
