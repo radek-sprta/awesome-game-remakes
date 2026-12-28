@@ -312,7 +312,7 @@ If you are looking for not only remakes have a look at:
 - [SDLPoP](https://github.com/NagyD/SDLPoP) - Port of Prince of Persia, based on the disassembly of the DOS version.
 - [sm64js](https://github.com/sm64jsarchive/sm64jsarchive) - Super Mario 64 reimplementation in JavaScript.
 - [SMS Launcher](https://github.com/chasem-dev/sms-launcher) - Recomp of Super Mario Sunshine.
-- [The Castles of Dr. Creep HD](https://github.com/Eclet74/castles-of-dr-creep-hd) - HD remaster of the 1984 Commodore 64 puzzle platformer, built on a C++/SDL2 reimplementation of the original game logic, for Windows and web browsers.
+- [The Castles of Dr. Creep HD](https://github.com/Eclet74/castles-of-dr-creep-hd) - HD remaster of the 1984 Commodore 64 puzzle platformer, built on a C++/SDL2 reimplementation of the original game logic, for Windows and web browsers. Requires the original .d64 disk image, which is not included. GPL v3.
 - [The Secret Chronicles of Dr. M](https://github.com/secretchronicles/TSC) - Adaptation of Secret Mario Chronicles. :flower_playing_cards:
 - [UnleashedRecomp](https://github.com/hedge-dev/UnleashedRecomp) - An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.
 - [VVVVV](https://github.com/TerryCavanagh/vvvvvv) - The source code to VVVVVV.
