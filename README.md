@@ -403,6 +403,7 @@ If you are looking for not only remakes have a look at:
 - [wc1-re](https://github.com/neuromancer/wc1-re) - Open-source recomp of Wing Commander I.
 - [wc2-re](https://github.com/neuromancer/wc2-re) - Open-source recomp of Wing Commander II.
 - [Wing Commander 1 Reloaded](https://wingcomreloaded.itch.io/wingcommander1reloaded) - Modern recreation of Wing Commander I.
+- [WCCF Online](https://github.com/Mine-FNL/wccf-online) - Browser-based fan recreation of Sega's World Club Champion Football arcade collectible-card football manager, with its own bundled card database and no original game files required. :flower_playing_cards:
 
 ## Strategy
 - [aeon](https://github.com/lordbasilaiassistant-sudo/aeon) - Open-source browser god-game & civilization sim where every creature is a real, evolving neural network. Fusion of WorldBox (god sandbox) and Civ (deep progression) - lead a people in Survival or shape the world in Creative. Artificial life, genetic evolution, emergent societies.
