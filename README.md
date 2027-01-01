@@ -518,6 +518,7 @@ If you are looking for not only remakes have a look at:
 - [Sourcehold](https://github.com/sourcehold/Sourcehold) - Implementation of Stronghold by Firefly Studios.
 - [Space Empires 4](https://github.com/lowlevelmetal/OpenSE4) - Spec-based remake of Space Empires 4.
 - [Stone Kingdoms](https://gitlab.com/stone-kingdoms/stone-kingdoms) - A real-time strategy game made with LÖVE based on the original Stronghold by Firefly studios.
+- [TA Reborn](https://github.com/Jared-woodruff/TA-Reborn) - Clean-room reimplementation of the Total Annihilation (1997) engine in Rust for Windows, macOS, Linux and Steam Deck.
 - [terra-concordia-public](https://github.com/terraconcordiagame/terra-concordia-public) - Press kit, release notes & community resources for Terra Concordia — a digital eurogame by NCB Company.
 - [TheOldWorld](https://github.com/Towhidul-Islam5797/TheOldWorld) - 2D Isometric RTS Game
 - [thinker](https://github.com/induktio/thinker) - Improved game engine features for SMACX.
